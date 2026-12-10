@@ -32,8 +32,8 @@ function build(ref){var tp=[].filter.call(g('spkt').querySelectorAll('input'),fu
   L.push('Role: '+v('role2'),'Length: '+v('len'));
   if(v('msg'))L.push('','Note: '+v('msg'));
   L.push('','Please share availability and next steps. Thank you.');return L.join('\n')}
-function mail(t,ref){var a=document.createElement('a');a.href='mailto:taichairman@gmail.com?subject='+encodeURIComponent('Speaker invitation: '+v('event')+' ('+ref+')')+'&body='+encodeURIComponent(t);document.body.appendChild(a);a.click();a.remove()}
-function wa(t){open('https://wa.me/919860930380?text='+encodeURIComponent(t),'_blank','noopener')}
+function mail(t,ref){var a=document.createElement('a');a.href='mailto:markasehq@gmail.com?subject='+encodeURIComponent('Speaker invitation: '+v('event')+' ('+ref+')')+'&body='+encodeURIComponent(t);document.body.appendChild(a);a.click();a.remove()}
+function wa(t){open('https://wa.me/918830376414?text='+encodeURIComponent(t),'_blank','noopener')}
 function send(ch,fresh){if(!check())return;var n=new Date(),ref=(last&&!fresh)?last.ref:'SPK-'+String(n.getFullYear()).slice(2)+('0'+(n.getMonth()+1)).slice(-2)+('0'+n.getDate()).slice(-2)+'-'+Math.floor(1000+Math.random()*9000);
   var t=build(ref);last={ref:ref,t:t};
   if(ch==='mail')mail(t,ref);else wa(t);
