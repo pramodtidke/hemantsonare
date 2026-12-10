@@ -1,0 +1,64 @@
+/* Orange accent system */
+/* ===== Accent system v0.22.0 - orange #ff6a13, used sparingly =====
+   --ac  : fills, lines, dots, rings (graphic use)
+   --act : orange for TEXT on the page background (deeper in light mode for contrast)
+   --aci : orange for TEXT on inverse (black in light mode / light in dark mode) bands */
+:root{--ac:#ff6a13;--actl:#e8570c;--act-d:#cf430c;--aci:#ff6a13;--act:var(--act-d)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--act-d:#ff6a13;--actl:#ff6a13;--aci:#cf430c}}
+:root[data-theme=dark]{--act-d:#ff6a13;--actl:#ff6a13;--aci:#cf430c}
+.inv,.band,.phqb{--act:var(--aci)}.band.lt{--act:var(--act-d)}
+.hero,.gvp .gvh,#intro{--act:#ff6a13}
+::selection{background:var(--ac);color:#000}
+:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
+/* progress bar + brand mark */
+#bar{background:var(--ac);height:3px}
+header .logo svg{stroke:var(--ac)}#intro svg{stroke:var(--ac)}
+@media(min-width:60.01rem){nav a{position:relative}nav a.act:after{content:"";position:absolute;left:0;right:0;bottom:-.5rem;height:2px;border-radius:2px;background:var(--ac)}}
+/* eyebrow labels */
+.eye,.bio .eye,.php .eye,.gvp .eye{color:var(--act)}
+/* buttons: black pills turn orange on hover; one orange primary per page header/closing */
+.btn:hover,.hero .btn:hover,.band .btn:hover,.band.lt .btn:hover{background:var(--ac);border-color:var(--ac);color:#000;opacity:1}
+.ghost:hover,.hero .ghost:hover{background:none;border-color:var(--ac);color:var(--act);opacity:1}.hero .ghost:hover{color:var(--ac)}
+.hero .btn:not(.ghost),.bhero .btn:not(.ghost),.phcl .btn:not(.ghost){background:var(--ac);border-color:var(--ac);color:#000}
+.hero .btn:not(.ghost):hover,.bhero .btn:not(.ghost):hover,.phcl .btn:not(.ghost):hover{background:var(--inv);border-color:var(--inv);color:var(--on)}
+.hero .btn:not(.ghost):hover{background:#f5f5f7;border-color:#f5f5f7;color:#000}
+/* hero */
+.hero .fc b{color:var(--ac)}.cue{background:linear-gradient(var(--ac),transparent)}
+/* quote bands: short orange rule above the quotation */
+.qt .big,.bqt .big,.phqb .big{position:relative;padding-top:1.7rem}
+.qt .big:before,.bqt .big:before,.phqb .big:before{content:"";position:absolute;left:0;top:0;width:3.2rem;height:3px;border-radius:3px;background:var(--ac)}
+/* numbers */
+.stats b,.bst b,.pg4 b{color:var(--actl)}
+/* timelines */
+.tl .pg{background:var(--ac)}.ty:after{border-color:var(--ac)}.ty.on:after{background:var(--ac)}
+.btl>i{background:var(--ac)}.bti::before{border-color:var(--ac)}.bti.in::before{background:var(--ac)}
+/* cards */
+.bid .card:hover::before{color:var(--ac)}.rc:hover::after{color:var(--ac)}.rc::after,.bid .card::before{transition:color .4s}
+.rc::before,.ec::before{background:radial-gradient(20rem circle at var(--x,50%) var(--y,0),rgba(255,106,19,.16),transparent 60%)}
+.ec:hover b{color:var(--ac);-webkit-text-stroke-color:var(--ac)}
+.phc:after{background:var(--ac)}.phc:hover .pnum{color:var(--ac)}
+.bpl div{border-top-color:var(--ac)}
+.pn.pi svg [fill="var(--ink)"],.wk figure svg [fill="var(--ink)"]{fill:var(--ac)}
+/* biography header */
+.bpt::before{background:conic-gradient(var(--ac),transparent 30%,var(--ac) 60%,transparent)}
+.bfl{background:var(--ac);color:#000}
+/* chips, accordion, tabs, links */
+.chips span:hover,.php .phchips span:hover{background:var(--ac);border-color:var(--ac);color:#000}
+summary:after{color:var(--act)}
+footer a:hover{color:var(--act)}
+.bio .back:hover,.php .back:hover,.gvp .back:hover{color:var(--act)}.gvp .gvh .back:hover{color:var(--ac)}
+.av img{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--ac)}
+.cd{background:var(--ac)}
+/* maps (homepage) */
+.gpin,.gkey .k2,.gplane{fill:var(--ac)}.gping,.gring,.ghome{stroke:var(--ac)}
+/* atlas (global visits page) */
+.gvp .pin{background:var(--ac);border-color:#000;box-shadow:0 0 0 1px rgba(255,106,19,.7)}
+.gvp .pin.cl{box-shadow:0 0 0 1px rgba(255,106,19,.7),0 0 0 7px rgba(255,106,19,.18)}
+.gvp .pin:hover{box-shadow:0 0 0 5px rgba(255,106,19,.35)}
+.gvp .pin.sel,.gvp .pin.sel.w{background:#fff;box-shadow:0 0 0 6px rgba(255,106,19,.5)}
+.gvp .pin.sel:after{border-color:var(--ac)}
+.gl-h{stroke:var(--ac)}.gvp .pl .bar{background:var(--ac)}
+.gvp .gtabs button[aria-pressed=true],.gvp .gch button[aria-pressed=true]{background:var(--ac);border-color:var(--ac);color:#000}
+/* work philosophy page: same orange, text variant for small labels */
+.php .phpn .phno,.php .phcd .phtag{color:var(--act)}
+.php .phbar{height:3px}

@@ -1,0 +1,4 @@
+/* Black and white photos turn to colour in focus */
+/* Photos: black and white until the section is in focus, then real colour (0.23.0) */
+.live .pt img,.live .pf img,.live .av img,.live .pc img,.live figure img,.live .shots img,.live .gal .gi img{filter:none;transition:filter 1s ease,transform 1.2s cubic-bezier(.2,.7,.2,1)}
+@media(hover:hover){section:hover .pt img,section:hover .pf img,section:hover .av img,section:hover .pc img,section:hover figure img,section:hover .shots img,section:hover .gal .gi img{filter:none}}

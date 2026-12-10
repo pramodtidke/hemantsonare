@@ -1,0 +1,2 @@
+/* Marks the section in view with .live (colour photos). */
+(function(){var S=[].slice.call(document.querySelectorAll('section,.hero'));if(!('IntersectionObserver' in window)){S.forEach(function(e){e.classList.add('live')});return}var io=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle('live',e.isIntersecting)})},{rootMargin:'-30% 0px -30% 0px'});S.forEach(function(e){io.observe(e)})})();

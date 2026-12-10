@@ -1,0 +1,19 @@
+/* "Where the work lands" (#impact): stacked cards with animated illustrations. Loads after 20-initiatives.css */
+.sc{--n:"01"}
+.sc>div:first-child{position:relative;z-index:1}
+.sc .scn{display:flex;align-items:center;gap:.8rem;margin-bottom:1rem}
+.sc .scn i{display:grid;place-items:center;width:2.8rem;height:2.8rem;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.sc .scn svg{width:1.4rem;height:1.4rem;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.sc .scn b{font-size:.8rem;font-weight:600;letter-spacing:.14em;color:var(--act)}
+.sc .scn:after{content:"";height:1px;flex:1;max-width:5rem;background:linear-gradient(90deg,var(--line),transparent)}
+.sc p{font-size:1.05rem;line-height:1.55}
+.pn.pi{position:relative;overflow:hidden;background:radial-gradient(circle at 78% 22%,color-mix(in srgb,var(--ac) 16%,transparent),transparent 55%),radial-gradient(var(--line) 1.4px,transparent 1.6px) 0 0/16px 16px,var(--bg)}
+.pn.pi:before{content:"";position:absolute;left:0;right:0;bottom:0;height:34%;background:linear-gradient(0deg,color-mix(in srgb,var(--ac) 7%,transparent),transparent);pointer-events:none}
+.pi svg.ia{position:relative;max-height:15rem;padding:2%;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.sc:hover .pi svg.ia{transform:scale(1.04)}
+.ia .flip{transform-origin:0% 50%;animation:iaFlip 3.6s ease-in-out infinite}
+@keyframes iaFlip{0%,12%{transform:scaleX(1)}46%{transform:scaleX(-.2)}50%{transform:scaleX(-1);opacity:.4}54%,100%{transform:scaleX(1);opacity:1}}
+.ia .gb.d3{animation-delay:-3.8s}
+.pn.pi svg [stroke="var(--ink)"]{stroke:var(--ac)}
+@media(max-width:60rem){.sc{padding:1.3rem}.sc .scn{margin-bottom:.7rem}.pi svg.ia{max-height:12rem}}
+@media(prefers-reduced-motion:reduce){.ia .flip{animation:none}}

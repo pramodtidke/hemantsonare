@@ -1,0 +1,7 @@
+/* Award photo wall */
+#sa{display:block;position:relative;overflow:hidden;height:min(36rem,92vw);padding:0;border-radius:28px;background:transparent;scroll-snap-type:none;perspective:1100px}
+#sa .vw{position:absolute;inset:-25% -8%;display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;transform:rotateX(14deg) rotateZ(-7deg) scale(1.08);transform-origin:center}
+#sa .vc{overflow:hidden;height:100%}#sa .vt{display:flex;flex-direction:column;gap:1rem;animation:vup 36s linear infinite}#sa .vc:nth-child(2) .vt{animation-direction:reverse}#sa .vw:hover .vt{animation-play-state:paused}
+#sa .vt button{flex:none;width:100%;height:auto;aspect-ratio:4/3;border-radius:18px}#sa .vt button:hover{z-index:2}#sa .vt button:before{display:none}#sa .vt img{filter:none!important;object-fit:cover;image-rendering:auto}#sa .vt button{background:transparent;box-shadow:0 8px 24px #0002}
+@keyframes vup{to{transform:translateY(calc(-33.3333% - .3333rem))}}
+@media(prefers-reduced-motion:reduce){#sa .vt{animation:none}}

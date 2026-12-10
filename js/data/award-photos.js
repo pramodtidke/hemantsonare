@@ -1,0 +1,2 @@
+/* Award photo paths (AW). */
+var AW=["assets/awards/award-01.jpg", "assets/awards/award-02.jpg", "assets/awards/award-03.jpg", "assets/awards/award-04.jpg", "assets/awards/award-05.jpg", "assets/awards/award-06.jpg", "assets/awards/award-07.jpg", "assets/awards/award-08.jpg", "assets/awards/award-09.jpg", "assets/awards/award-10.jpg", "assets/awards/award-11.jpg", "assets/awards/award-12.jpg", "assets/awards/award-13.jpg"];

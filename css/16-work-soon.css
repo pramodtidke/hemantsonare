@@ -1,0 +1,40 @@
+/* "Being built by Markase.in" placeholder view (#work-soon) */
+.wkp{--ink:#f5f5f7;--mute:#a1a1a6;--line:#2c2c2e;--b2:#141012;--bg:#0a0706;--wk:#ff6a13;position:relative;overflow:hidden;background:#0a0706;color:#f5f5f7;padding:clamp(1.2rem,2.5vw,1.8rem) 0 0}
+.wkp:before{content:"";position:absolute;inset:0;background:radial-gradient(#ffffff14 1px,transparent 1.2px) 0 0/24px 24px;mask:linear-gradient(#000,transparent 85%);-webkit-mask:linear-gradient(#000,transparent 85%);pointer-events:none}
+.wkp:after{content:"";position:absolute;left:50%;top:18rem;width:46rem;height:30rem;translate:-50% 0;background:radial-gradient(closest-side,#ff6a1330,transparent);pointer-events:none}
+.wkp .w{position:relative;z-index:1}
+.wkp .back{display:inline-block;margin-bottom:1.6rem;color:#a1a1a6;font-size:.9rem}.wkp .back:hover{color:#ff6a13}
+.wkp .wkh{display:grid;gap:.6rem;max-width:46rem}
+.wkp .eye{margin:0;color:#ff6a13;font-size:.9rem;letter-spacing:.08em;text-transform:uppercase}
+.wkp h1{font-size:clamp(2.2rem,5.6vw,4.2rem);line-height:1.02;letter-spacing:-.04em;margin:0}
+.wkp .lead{color:#a1a1a6;margin:.4rem 0 0}
+.wkp .lead b{color:#f5f5f7;font-weight:500}
+.wks{margin-top:clamp(1.8rem,4vw,3rem);border:1px solid #2c2c2e;border-radius:28px;background:#0f0b0a;padding:clamp(.6rem,2vw,1.4rem);position:relative}
+.wks svg{width:100%;height:auto;display:block;max-height:30rem;margin:auto}
+.wkbr{color:#ff6a13;white-space:nowrap}
+.wks .bit{transform-box:fill-box;transform-origin:0 50%;transform:scaleX(0)}
+.wkchip{position:absolute;left:clamp(.8rem,2vw,1.4rem);top:clamp(.8rem,2vw,1.4rem);display:flex;align-items:center;gap:.6rem;background:#1c1c1ebf;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid #3a3a3c;border-radius:99px;padding:.45rem 1rem;font-size:.85rem;color:#f5f5f7}
+.wkchip i{width:.5rem;height:.5rem;border-radius:50%;background:#ff6a13;animation:wkp 1.4s ease-in-out infinite}
+.wkchip b{font-variant-numeric:tabular-nums;color:#ff6a13;font-weight:600;min-width:2.4em;text-align:right}
+@keyframes wkp{50%{opacity:.25;transform:scale(.7)}}
+.wkst{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 0;padding:0;list-style:none}
+.wkst li{display:flex;align-items:center;gap:.5rem;border:1px solid #2c2c2e;border-radius:99px;padding:.4rem 1rem;font-size:.85rem;color:#8e8e93;transition:color .3s,border-color .3s,background .3s}
+.wkst li:before{content:"";width:.55rem;height:.55rem;border-radius:50%;border:1px solid currentColor}
+.wkst li.now{color:#f5f5f7;border-color:#ff6a13}.wkst li.now:before{background:#ff6a13;border-color:#ff6a13;animation:wkp 1.4s ease-in-out infinite}
+.wkst li.done{color:#f5f5f7}.wkst li.done:before{background:#f5f5f7;border-color:#f5f5f7}
+.wkbot{display:flex;align-items:center;justify-content:space-between;gap:1rem 2rem;flex-wrap:wrap;margin-top:clamp(2.4rem,5vw,4rem);padding:1.6rem 0 2rem;border-top:1px solid #2c2c2e}
+.wkbot p{margin:0;color:#a1a1a6;font-size:.95rem;max-width:30rem}
+.wkmk{display:inline-flex;align-items:baseline;gap:.15rem;font-size:1.4rem;font-weight:600;letter-spacing:-.03em;color:#f5f5f7;border:1px solid #3a3a3c;border-radius:99px;padding:.55rem 1.2rem;transition:border-color .3s,background .3s}
+.wkmk em{font-style:normal;color:#ff6a13}.wkmk small{font-size:.8rem;font-weight:500;letter-spacing:0;color:#a1a1a6;margin-left:.15rem}
+.wkmk:hover{border-color:#ff6a13;background:#ff6a1314}
+.wkmk b{font-weight:400;color:#a1a1a6;font-size:.85rem;margin-right:.6rem;letter-spacing:0}
+@media(max-width:40rem){.wkchip{position:static;margin:.2rem 0 .6rem;width:max-content}.wks{padding:.8rem}}
+@media(prefers-reduced-motion:reduce){.wkchip i,.wkst li.now:before{animation:none}}
+
+/* "Soon" badge on menu items whose page is not built yet */
+nav a .soon{display:none;font-style:normal;font-size:.6rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--act,#cf430c);border:1px solid currentColor;border-radius:99px;padding:.08rem .42rem;margin-left:.4rem;vertical-align:.12em;line-height:1.3;white-space:nowrap}
+@media(min-width:60.01rem) and (max-width:78rem){nav{gap:1rem;font-size:.82rem}nav a .soon{margin-left:.25rem;padding:.05rem .32rem}}
+/* "Soon" tags show in the mobile menu only */
+@media(max-width:60rem){nav a .soon{display:inline-block;font-size:.65rem;margin-left:.6rem}}
+header .logo{white-space:nowrap}
+@media(min-width:60.01rem) and (max-width:68rem){nav{gap:.75rem;font-size:.78rem}header .w{gap:.8rem}}
